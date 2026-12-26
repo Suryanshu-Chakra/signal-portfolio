@@ -1,0 +1,30 @@
+SIGNAL — PRESERVED 3D EDITION
+
+This is the restored version based on the earlier SIGNAL design you preferred.
+
+PRESERVED
+- Monochrome editorial layout, story chapters, typography, loader, menu and bottom journey index.
+- The original 3D-style point-cloud bust model. It is rendered from a particle map, not pasted as a photograph.
+- The same fixed, front-facing identity model appears in the introduction and closing contact chapter.
+- The portrait remains upright and front-facing (no continuous head spin). On desktop, moving the pointer over it creates subtle depth parallax and local particle response.
+- Elliptical 3D orbit planes precess gently; satellite points travel around them continuously. Background particles drift and shimmer.
+- Circular transition pulses still play when the active chapter changes. Project sculptures and thumbnails retain their interactive motion.
+- The original interactive project sculptures and animated project thumbnails remain active and rotate independently.
+- Scroll reveals, section navigation, project case studies and responsive layout remain in place.
+
+WHAT WAS REFINED
+- Clearer introductory description.
+- Clearer contact invitation.
+- Replaced the damaged portrait sampling asset with a clean monochrome point-cloud map from the earlier visual treatment.
+- Removed the oversized photo-texture rendering that caused the face to look pasted on.
+- Restored the ambient motion that was missing from the production upload: elliptical orbits, satellites and moving background particles.
+
+RUN
+1. Extract the complete ZIP folder.
+2. On Windows, double-click START_SIGNAL.bat.
+3. Keep the terminal window open while using the website.
+
+Alternatively, open the folder in VS Code and use Live Server, or run:
+  python start_signal.py
+
+Do not open index.html from inside the ZIP. A local server is recommended because the portrait canvas reads pixel data from the point-map image.

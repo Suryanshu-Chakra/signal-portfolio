@@ -1,0 +1,21 @@
+SIGNAL — RELEASE CHECKLIST
+
+PACKAGE
+- Static site; index.html lives at the root.
+- Local CSS, JS, portrait assets, and nine case-study IDs are included.
+- Vercel and GitHub Pages configuration files are included.
+
+CHECKS RUN
+- JavaScript syntax checks: app.js, projects.js, case-study.js.
+- vercel.json parsed as valid JSON.
+- All relative HTML references resolved to local files.
+- All nine project links have corresponding case-study data.
+- Local HTTP checks returned 200 for homepage, styles, scripts, all portrait assets, favicon, robots.txt, 404 page and hosting config.
+- ZIP archive integrity will be checked after packaging.
+
+NOT YET DONE
+- A browser rendering/interaction pass could not be run in this environment.
+- GitHub repository creation/push is pending the user's connected GitHub account.
+- Vercel production deploy is pending the user's connected Vercel account.
+- Domain, canonical URL and sitemap are pending the chosen domain.
+- Only the AI Business Intelligence Agent currently has a verified direct public source repository.
